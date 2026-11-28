@@ -28,7 +28,7 @@ You don't need any cloud experience to start.
 |---|---|---|
 | 1 | [Terminal, Permissions, Homebrew and jq](docs/day-01-terminal-homebrew-jq.md) | Moving around the terminal, reading file permissions, installing tools, working with JSON |
 | 2 | [Git, GitHub, SSH and a Safe AI Assistant](docs/day-02-git-github-ssh.md) | Commits, branches, pull requests, securing GitHub, SSH keys, `.gitignore`, setting up Claude Code safely |
-
+| 3 | [PATH, Duplicates and Aliases](docs/day-03-path-aliases.md) | How the shell finds programs, fixing a duplicate PATH entry, making shortcut commands with aliases |
 More guides are added as the course goes on.
 
 ## Extra pages
