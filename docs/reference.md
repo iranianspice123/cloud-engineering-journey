@@ -18,6 +18,7 @@ Commands are grouped by topic, not by day. New commands are added here as each g
 - [Homebrew](#homebrew)
 - [JSON and jq](#json-and-jq)
 - [The nano editor](#the-nano-editor)
+- [VS Code](#vs-code)
 - [Clipboard](#clipboard)
 - [Git: the ideas](#git-the-ideas)
 - [Git: the commands](#git-the-commands)
@@ -262,6 +263,16 @@ Real-life example: a **form** with boxes filled in. `name` is the box label, `we
 ⚠️ `Ctrl` is the **Control** key, not `Cmd`. If you exit without saving, your changes are lost. If nano is closed unexpectedly, it may rescue your work as `filename.save`.
 
 ---
+## VS Code
+
+| Command / key | What it does |
+|---|---|
+| `code .` | Opens the current folder in VS Code |
+| Ctrl + backtick (the key left of Z) | Opens the built-in terminal |
+| Source Control (branch icon) | Shows changed files. **M** = Modified, **U** = Untracked |
+| `code --list-extensions` | Lists installed add-ons |
+
+---
 
 ## Clipboard
 
@@ -313,6 +324,9 @@ edit  →  git add  →  git commit  →  git push
 | `git --version` | Checks Git is installed | → `git version 2.x` |
 | `git init` | Turns a folder into a Git repo | Run once per project |
 | `git status` | Shows what's going on: changed files, branch, anything waiting. **Safe to run any time.** | Run it before and after everything |
+| `git diff` | Shows changes you haven't staged yet. `+` = added, `-` = removed. Press `q` to exit. | `git diff README.md` |
+| `git show` | Shows your last commit and exactly what changed in it | Check before you push |
+| `git checkout -b name` | Creates a new branch and moves onto it (same as `git switch -c`) | `git checkout -b docs/day-4-vscode` |
 | `git add file` | Stages a file (puts it on the ready-to-save list) | `git add README.md` |
 | `git add folder` | Stages everything in a folder | `git add docs` |
 | `git commit -m "msg"` | Saves a snapshot with a message | `git commit -m "Add Day 1 guide"` |
