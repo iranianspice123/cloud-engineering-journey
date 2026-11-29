@@ -80,6 +80,8 @@ More guides are added as the course goes on.
 └── docs/
     ├── day-01-...md     ← daily guides
     ├── day-02-...md
+    ├── day-03-...md
+    ├── day-04-...md
     ├── reference.md     ← commands and jargon
     └── how-ai-is-used.md
 ```
