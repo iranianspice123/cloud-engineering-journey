@@ -25,7 +25,6 @@ Commands are grouped by topic, not by day. New commands are added here as each g
 - [GitHub](#github)
 - [SSH keys](#ssh-keys)
 - [Security words](#security-words)
-- [Claude Code and AI safety](#claude-code-and-ai-safety)
 - [Cloud and Terraform words](#cloud-and-terraform-words)
 - [AWS CLI commands](#aws-cli-commands) (coming soon)
 - [Terraform commands](#terraform-commands) (coming soon)
@@ -130,9 +129,21 @@ d    rwx    r-x    r-x
 |---|---|
 | `drwxr-xr-x` | A folder. You can do anything. Others can look but not change. |
 | `-rw-r--r--` | A file. You can read and change it. Others can only read it. |
-| `-rw-------` | A file only you can read and change. ✅ The right setting for secrets. |
+| `-rw-------` | A file only you can read and change. The right setting for secrets. |
 
 **Tip:** always check the **first character** first.
+
+### Changing permissions
+
+| Command | What it does | Example |
+|---|---|---|
+| `ls -ld folder` | Shows the permissions of the folder itself, not what's inside | `ls -ld ~/.ssh` |
+| `chmod 700 folder` | Only you can open, read and change it | `chmod 700 ~/.aws` |
+| `chmod 600 file` | Only you can read and change it | `chmod 600 ~/.ssh/id_ed25519` |
+| `chmod 755 folder` | You do everything, others can look and enter | `chmod 755 ~/projects` |
+| `chmod 644 file` | You change it, others can read it | `chmod 644 notes.txt` |
+
+**Permission numbers:** `r` = 4, `w` = 2, `x` = 1. Add them up for each group, so `rwx` = 7 and `rw-` = 6. The three numbers are you, group, everyone else.
 
 ---
 
@@ -260,7 +271,7 @@ Real-life example: a **form** with boxes filled in. `name` is the box label, `we
 | `Ctrl + O`, then `Enter` | **Saves**. Look for `Wrote ... lines` at the bottom. |
 | `Ctrl + X` | Exits |
 
-⚠️ `Ctrl` is the **Control** key, not `Cmd`. If you exit without saving, your changes are lost. If nano is closed unexpectedly, it may rescue your work as `filename.save`.
+`Ctrl` is the **Control** key, not `Cmd`. If you exit without saving, your changes are lost. If nano is closed unexpectedly, it may rescue your work as `filename.save`.
 
 ---
 ## VS Code
@@ -428,21 +439,6 @@ After the pull request is merged on GitHub: `git switch main`, `git pull`, then 
 | **noreply email** | A private GitHub email for your commits, so your real email stays hidden | A PO box instead of your home address |
 | **Secret** | Anything that gives access: passwords, keys, tokens | House keys |
 | **Least privilege** | Give people and tools only the access they need | A cleaner gets a key to the house, not the safe |
-
----
-
-## Claude Code and AI safety
-
-| Term | What it means | Real-life example |
-|---|---|---|
-| **Claude Code** | An AI assistant that can read files and run commands inside a project | A capable cleaner working in your house |
-| **`CLAUDE.md`** | Instructions for Claude in this repo | A note on the fridge. Polite, not forced. |
-| **`.claude/settings.json`** | Rules Claude Code **enforces** | Locked doors |
-| **Deny rule** | A rule that blocks an action | "This door stays locked" |
-| `Read(~/.ssh/**)` | Blocks reading anything in the SSH folder. `**` = everything inside, at any depth. | Locking a whole room |
-| `Bash(aws *)` | Blocks any terminal command starting with `aws`. `*` = anything after it. | "No using the credit card, for anything" |
-| **Permission prompt** | Claude Code asking you before it does something | The cleaner asking "can I move this?" |
-| **Sandboxing** | A stronger way to limit what commands can reach (covered later) | A room with no windows |
 
 ---
 

@@ -27,18 +27,18 @@ You don't need any cloud experience to start.
 | Day | Guide | What you'll learn |
 |---|---|---|
 | 1 | [Terminal, Permissions, Homebrew and jq](docs/day-01-terminal-homebrew-jq.md) | Moving around the terminal, reading file permissions, installing tools, working with JSON |
-| 2 | [Git, GitHub, SSH and a Safe AI Assistant](docs/day-02-git-github-ssh.md) | Commits, branches, pull requests, securing GitHub, SSH keys, `.gitignore`, setting up Claude Code safely |
+| 2 | [Git, GitHub and SSH](docs/day-02-git-github-ssh.md) | Commits, branches, pull requests, securing GitHub, SSH keys, `.gitignore` |
 | 3 | [PATH, Duplicates and Aliases](docs/day-03-path-aliases.md) | How the shell finds programs, fixing a duplicate PATH entry, making shortcut commands with aliases |
 | 4 | [VS Code, Your Code Editor](docs/day-04-vscode.md) | Opening projects from the terminal, the built-in terminal, Git in VS Code, managing extensions |
+| 5 | [Changing Permissions with chmod](docs/day-05-permissions.md) | Reading `rwx`, permission numbers like `700` and `600`, locking down secret files |
 
-More guides are added as the course goes on.
+More guides will be added over time.
 
 ## Extra pages
 
 | Page | What's in it |
 |---|---|
 | [Commands and Jargon Reference](docs/reference.md) | Every command and term used so far, explained simply with examples |
-| [How AI Is Used in This Guide](docs/how-ai-is-used.md) | How AI helps with learning, where it doesn't, and the safety rules around it |
 
 ## What's coming
 
@@ -59,12 +59,12 @@ More guides are added as the course goes on.
 | **Watch the cost** | Budget alerts go on before you build anything in the cloud, and everything gets cleaned up afterwards. |
 | **Check, don't assume** | After every change, check it worked (`git status`, `ls`, `terraform plan`). |
 | **Understand before you run** | If you can't say what a command does, don't run it yet. |
-| **AI is a helper, not a crutch** | AI can explain and draft, but you check its work and make the decisions. |
+| **Back up first** | Copy a file before you change it, so a mistake is easy to undo. |
 
 ## What you'll need
 
 - A Mac (most steps also work on Linux)
-- About 10–15 hours a week
+- A few hours a week
 - A free GitHub account
 - An AWS account (from Stage 2). Early guides cost **£0**. Any guide that costs money says so at the start and shows you how to clean up.
 
@@ -73,15 +73,12 @@ More guides are added as the course goes on.
 ```
 .
 ├── README.md            ← you are here
-├── CLAUDE.md            ← rules for the AI assistant in this repo
-├── .claude/
-│   └── settings.json    ← locks that stop the AI touching secrets
 ├── .gitignore           ← files Git must never save
 └── docs/
     ├── day-01-...md     ← daily guides
     ├── day-02-...md
     ├── day-03-...md
     ├── day-04-...md
-    ├── reference.md     ← commands and jargon
-    └── how-ai-is-used.md
+    ├── day-05-...md
+    └── reference.md     ← commands and jargon
 ```
