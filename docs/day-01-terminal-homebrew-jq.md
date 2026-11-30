@@ -111,11 +111,11 @@ d    rwx    r-x    r-x
 | `drwx------` | A **folder** only you can open, read and change. Nobody else can do anything. |
 | `drwxr-xr-x` | A **folder**. You can do everything. Everyone else can read and enter, but **not change** it. |
 | `-rw-r--r--` | A **file**. You can read and change it. Everyone else can only read it. |
-| `-rw-------` | A **file** only you can read and change. ✅ Correct setting for secrets. |
+| `-rw-------` | A **file** only you can read and change. Correct setting for secrets. |
 
 **Tip:** always check the **first character** first (`d` or `-`), then read the three groups.
 
-### 🔐 Security note
+### Security note
 
 If you've used AWS before, you may have a `~/.aws` folder. It can contain secret keys.
 
@@ -145,9 +145,9 @@ On Apple Silicon, `which brew` should show `/opt/homebrew/bin/brew`.
 3. **Read the end of the output.** It shows "Next steps": two commands to run. Run them.
 4. Check it worked: `brew --version`
 
-> ⚠️ **Why copy from the official site?** That command downloads and runs a script with full access to your Mac. Only ever take commands like this from the official source.
+> **Why copy from the official site?** That command downloads and runs a script with full access to your Mac. Only ever take commands like this from the official source.
 
-> ❓ **`zsh: command not found: brew`** after installing? You skipped the "Next steps" commands. They add Homebrew to your **PATH**, the list of folders your terminal checks when you type a command.
+> **`zsh: command not found: brew`** after installing? You skipped the "Next steps" commands. They add Homebrew to your **PATH**, the list of folders your terminal checks when you type a command.
 
 ---
 
@@ -238,7 +238,7 @@ cloud engineer
 
 ---
 
-## 🐛 Troubleshooting: "I have two copies of jq!"
+## Troubleshooting: "I have two copies of jq!"
 
 Recent versions of macOS **already include jq** at `/usr/bin/jq`. After installing with Homebrew, you may have two copies.
 
@@ -265,7 +265,7 @@ jq --version
 
 ---
 
-## 💰 Cost check (if you already have an AWS account)
+## Cost check (if you already have an AWS account)
 
 Today costs nothing. If you've experimented with AWS before, though, it's worth a quick look:
 
@@ -273,11 +273,11 @@ Today costs nothing. If you've experimented with AWS before, though, it's worth 
 2. Search **Billing** at the top, then open **Billing and Cost Management**
 3. Check **Month-to-date cost**
 
-Forgotten test resources are the most common cause of surprise cloud bills. (We set up automatic budget alerts later in the programme.)
+Forgotten test resources are the most common cause of surprise cloud bills. (Automatic budget alerts are covered in a later guide.)
 
 ---
 
-## ✅ Day 1 checklist
+## Day 1 checklist
 
 - [ ] I can open Terminal and run basic commands (`pwd`, `ls`, `cd`, `mkdir`, `cat`)
 - [ ] I can read permissions like `drwxr-xr-x` and `-rw-------`
