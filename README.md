@@ -31,6 +31,7 @@ You don't need any cloud experience to start.
 | 3 | [PATH, Duplicates and Aliases](docs/day-03-path-aliases.md) | How the shell finds programs, fixing a duplicate PATH entry, making shortcut commands with aliases |
 | 4 | [VS Code, Your Code Editor](docs/day-04-vscode.md) | Opening projects from the terminal, the built-in terminal, Git in VS Code, managing extensions |
 | 5 | [Changing Permissions with chmod](docs/day-05-permissions.md) | Reading `rwx`, permission numbers like `700` and `600`, locking down secret files |
+| 6 | [Your First Shell Script](docs/day-06-first-script.md) | Writing and running a script, `chmod +x`, PATH and `~/.zshrc` |
 
 More guides will be added over time.
 
@@ -80,5 +81,6 @@ More guides will be added over time.
     ├── day-03-...md
     ├── day-04-...md
     ├── day-05-...md
+    ├── day-06-...md
     └── reference.md     ← commands and jargon
 ```
