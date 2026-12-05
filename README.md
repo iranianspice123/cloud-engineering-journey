@@ -33,6 +33,7 @@ You don't need any cloud experience to start.
 | 5 | [Changing Permissions with chmod](docs/day-05-permissions.md) | Reading `rwx`, permission numbers like `700` and `600`, locking down secret files |
 | 6 | [Your First Shell Script](docs/day-06-first-script.md) | Writing and running a script, `chmod +x`, PATH and `~/.zshrc` |
 | 7 | [Reading Input and Making Decisions](docs/day-07-input-and-if.md) | Asking for input with `read`, `if`/`else`/`fi`, checking files with `-f` and folders with `-d` |
+| 8 | [Repeating Work with for Loops](docs/day-08-loops.md) | Looping over lists and files with `for`/`do`/`done`, checking if a file can run with `-x`, and the difference between `-x` and `chmod` |
 
 More guides will be added over time.
 
