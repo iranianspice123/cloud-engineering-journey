@@ -84,5 +84,7 @@ More guides will be added over time.
     ├── day-04-...md
     ├── day-05-...md
     ├── day-06-...md
+    ├── day-07-...md
+    ├── day-08-...md
     └── reference.md     ← commands and jargon
 ```
